@@ -1,8 +1,18 @@
-# KaryaTech 👋
+<p align="center">
+  <img src="docs/assets/img/logo-with-text.jpg" alt="KaryaTech Community Logo" width="520" />
+</p>
 
-> **Vibe-to-Value Pipeline:** Membawa projek komuniti *Vibe Coder* daripada idea dan kod berbantukan AI kepada produk yang sedia untuk **geran R&D (universiti/kerajaan)** atau **pengambilalihan/pembelian oleh industri**.
+<h1 align="center">KaryaTech Community</h1>
 
-🌐 **Laman Web Utama:** [karyatechmy.github.io/web](https://karyatechmy.github.io/web)
+<p align="center">
+  <strong>Vibe-to-Value Pipeline:</strong> Membawa projek komuniti <em>Vibe Coder</em> daripada idea dan kod berbantukan AI kepada produk yang sedia untuk <strong>geran R&amp;D (universiti/kerajaan)</strong> atau <strong>pengambilalihan/pembelian oleh industri</strong>.
+</p>
+
+<p align="center">
+  🌐 <a href="https://karyatechmy.github.io/karyatechmy/"><strong>Laman Web Utama (GitHub Pages)</strong></a> •
+  💻 <a href="https://github.com/karyatechmy"><strong>GitHub</strong></a> •
+  ✉️ <a href="mailto:karyatech.my@gmail.com"><strong>karyatech.my@gmail.com</strong></a>
+</p>
 
 ---
 
@@ -45,7 +55,8 @@ Untuk menjaga reputasi komuniti di mata industri dan universiti, setiap projek p
 
 ---
 
-## Pautan
+## Identiti Jenama
 
-- 🌐 **Website Utama:** [https://karyatechmy.github.io/web](https://karyatechmy.github.io/web)
-- 💻 **GitHub:** [https://github.com/karyatechmy](https://github.com/karyatechmy)
+<p align="center">
+  <img src="docs/assets/img/logo-with-guide.jpg" alt="KaryaTech Brand Identity Guidelines" width="720" />
+</p>
